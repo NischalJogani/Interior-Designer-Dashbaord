@@ -1,0 +1,8 @@
+[server]
+# For local development
+# headless = true  # Uncomment for Railway deployment
+# port = 8080  # Railway will override this
+# enableCORS = false  # For Railway deployment only
+
+[browser]
+gatherUsageStats = false
